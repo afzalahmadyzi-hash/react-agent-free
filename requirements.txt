@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-community
+langgraph
+langchain-ollama
+duckduckgo-search
+wikipedia
+requests
+python-dotenv
